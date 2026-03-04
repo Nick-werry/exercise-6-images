@@ -1,0 +1,37 @@
+.image {
+    width: 100%;
+    margin: auto;
+}
+
+.site-header {
+    padding: 30px;
+    margin: 0;
+}
+
+.footer {
+    padding: 20px;
+    margin: 0;
+}
+
+.list {
+    list-style-type: none;
+    padding: 0;
+}
+.list li {
+    display: inline-block;
+    margin-right: 50px;
+}
+
+
+.image {
+    display: block;
+    height: auto;
+}
+
+.paragraph {
+    text-align: center;
+}
+
+.main {
+    background-color: lightgrey;
+}
